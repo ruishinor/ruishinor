@@ -10,7 +10,8 @@ I'm working towards full-stack development, with a particular interest in UX, pr
 
 ## Selected projects
 
-- [NordicCiv](https://github.com/ruishinor/nordicciv) — an interactive map of Scandinavia built from geographical and statistical data.
+- [CoRe Awareness (Community Response Awareness)](https://github.com/ruishinor/CoRe-Awareness) — a map-based coordination workspace prototype for small civilian teams and preparedness exercises.
+- [Samvev](https://github.com/ruishinor/nordicciv) (formerly NordicCiv) — an interactive map of Scandinavia for exploring how geography, society and infrastructure connect.
 - [ProgressPal](https://github.com/ruishinor/ProgressPal) — a study companion for learning programming and tracking progress.
 - [Rucking Revolution](https://github.com/ruishinor/ruckrev-revisited) — practical training tools and resources for civilian rucking communities.
 - [Drawn by Sound](https://github.com/ruishinor/DrawnBySound) — a browser-based tool that turns audio into live visual patterns.
